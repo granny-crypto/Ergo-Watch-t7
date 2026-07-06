@@ -1,0 +1,6 @@
+{
+  "name": "Ergo-Watch",
+  "description": "Ergo-Watch - An elegant web experience with customizable cinemagraph curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
